@@ -1,0 +1,31 @@
+{
+  "household": {
+    "servings": 4,
+    "avoid": [],
+    "avoid_words": {},
+    "trust_existing_recipes": false,
+    "weeknight_minutes": 40,
+    "leftover_nights": "1-2",
+    "notes": []
+  },
+  "planning": {
+    "lookback_days": 45,
+    "skip_categories": ["dessert", "breakfast", "sides"]
+  },
+  "shopping": {
+    "list": "Shopping",
+    "automatic": true,
+    "cleanup_when_dinner_deleted": true
+  },
+  "home_assistant": {
+    "mealie_todo": "todo.mealie_shopping",
+    "alexa_todo": "",
+    "phones": [],
+    "theme": "",
+    "nav_chips": []
+  },
+  "claude": {
+    "model": "sonnet",
+    "path": ""
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "household": {
+    "servings": 3,
+    "avoid": ["gluten", "nuts", "eggs"],
+    "avoid_words": {"mushrooms": ["mushroom", "portobello", "shiitake"]},
+    "trust_existing_recipes": false,
+    "weeknight_minutes": 40,
+    "leftover_nights": "1-2",
+    "notes": ["Mild by default. Put chili or hot sauce in an optional \"to serve\" step."]
+  },
+  "home_assistant": {
+    "mealie_todo": "todo.mealie_shopping",
+    "alexa_todo": "todo.YOUR_ACCOUNT_shopping_list",
+    "phones": ["mobile_app_your_phone", "mobile_app_other_phone"],
+    "theme": "midnight-glass",
+    "nav_chips": [{"name": "Home", "icon": "mdi:home-variant", "path": "/lovelace/0"}]
+  }
+}

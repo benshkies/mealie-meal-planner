@@ -1,0 +1,29 @@
+send_mealie_list_to_alexa:
+  alias: Send Mealie shopping list to Alexa
+  mode: single
+  description: Copies unchecked Mealie shopping items to the Alexa shopping list, skipping ones already there. One-way, add-only.
+  sequence:
+  - action: todo.get_items
+    target:
+      entity_id: todo.mealie_shopping
+    data:
+      status: needs_action
+    response_variable: mealie
+  - action: todo.get_items
+    target:
+      entity_id: todo.YOUR_ACCOUNT_shopping_list
+    data:
+      status: needs_action
+    response_variable: alexa
+  - variables:
+      existing: '{{ alexa[''todo.YOUR_ACCOUNT_shopping_list''][''items''] | map(attribute=''summary'') | map(''lower'') | list }}'
+      to_add: '{% set ns = namespace(out=[]) %}{% for i in mealie[''todo.mealie_shopping''][''items''] %}{% if i.summary | lower not in existing %}{% set ns.out = ns.out + [i.summary] %}{% endif %}{% endfor %}{{ ns.out }}'
+  - repeat:
+      for_each: '{{ to_add }}'
+      sequence:
+      - action: todo.add_item
+        continue_on_error: true
+        target:
+          entity_id: todo.YOUR_ACCOUNT_shopping_list
+        data:
+          item: '{{ repeat.item }}'

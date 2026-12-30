@@ -1,0 +1,9 @@
+# Optional: a "Meals" chip for your own dashboard. Paste it into the `chips:` list of a
+# custom:mushroom-chips-card.
+type: template
+icon: mdi:silverware-fork-knife
+content: Meals
+icon_color: blue-grey
+tap_action:
+  action: navigate
+  navigation_path: /meal-plan/plan

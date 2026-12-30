@@ -1,0 +1,20 @@
+# Replace YOUR_USER (4 places) and the time zone, then copy to /etc/systemd/system/
+[Unit]
+Description=Meal plan button (Home Assistant -> Claude -> Mealie)
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+User=YOUR_USER
+WorkingDirectory=/home/YOUR_USER
+EnvironmentFile=/home/YOUR_USER/.claude/skills/weekly-meal-plan/.env
+Environment=TZ=Etc/UTC
+Environment=PYTHONUNBUFFERED=1
+StateDirectory=mealplan-button
+ExecStart=/usr/bin/python3 /home/YOUR_USER/.claude/skills/weekly-meal-plan/scripts/mealplan_button.py
+Restart=always
+RestartSec=15
+NoNewPrivileges=true
+
+[Install]
+WantedBy=multi-user.target

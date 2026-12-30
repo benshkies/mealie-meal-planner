@@ -1,0 +1,17 @@
+- id: meal_plan_phone_buttons
+  alias: 'Meal plan: phone buttons'
+  mode: queued
+  max: 5
+  description: Passes Approve / Try again / Cancel taps on the meal plan notification to the planner service.
+  triggers:
+  - trigger: event
+    event_type: mobile_app_notification_action
+  conditions:
+  - condition: template
+    value_template: '{{ (trigger.event.data.action | default('''', true)).startswith(''MEALPLAN_'') }}'
+  actions:
+  - action: input_text.set_value
+    target:
+      entity_id: input_text.meal_plan_decision
+    data:
+      value: '{{ trigger.event.data.action }}'

@@ -1,0 +1,92 @@
+{
+  "week_start": "2026-12-28",
+  "days": [
+    {
+      "date": "2026-12-28",
+      "kind": "new",
+      "tags": ["Quick", "Mild"],
+      "recipe": {
+        "@context": "https://schema.org",
+        "@type": "Recipe",
+        "name": "Honey-Garlic Chicken & Rice Bowls",
+        "description": "Mild, sweet-savory weeknight bowls. Label check: gluten-free tamari, chicken broth (GF).",
+        "recipeYield": "3 servings",
+        "prepTime": "PT10M",
+        "cookTime": "PT25M",
+        "totalTime": "PT35M",
+        "recipeCategory": ["Dinner"],
+        "recipeCuisine": "Asian-inspired",
+        "recipeIngredient": [
+          "1 cup jasmine rice",
+          "1 1/4 cups gluten-free chicken broth",
+          "1.25 lb boneless skinless chicken thighs, cut in 1-inch pieces",
+          "1 Tbsp cornstarch",
+          "1 Tbsp vegetable oil",
+          "3 Tbsp gluten-free tamari",
+          "2 Tbsp honey",
+          "2 cloves garlic, minced",
+          "2 cups broccoli florets",
+          "1 carrot, shredded",
+          "1 green onion, sliced"
+        ],
+        "recipeInstructions": [
+          {"@type": "HowToStep", "text": "Cook the rice in the broth according to package directions."},
+          {"@type": "HowToStep", "text": "Toss the chicken with the cornstarch. Brown in oil in a large skillet over medium-high heat, 6-7 minutes."},
+          {"@type": "HowToStep", "text": "Add the broccoli and 2 Tbsp water, cover, and steam 3 minutes."},
+          {"@type": "HowToStep", "text": "Stir in the tamari, honey, and garlic; simmer 2 minutes until glossy."},
+          {"@type": "HowToStep", "text": "Serve over rice topped with carrot and green onion. Add chili crisp at the table if anyone wants heat."}
+        ]
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "new",
+      "tags": ["Double Batch"],
+      "recipe": {
+        "@context": "https://schema.org",
+        "@type": "Recipe",
+        "name": "Mild Beef & Bean Chili (Double Batch)",
+        "description": "Makes 6 servings: dinner tonight plus leftovers tomorrow. Label check: chili powder (GF), beef broth (GF), corn chips (GF, nut-free facility).",
+        "recipeYield": "6 servings",
+        "prepTime": "PT10M",
+        "cookTime": "PT30M",
+        "totalTime": "PT40M",
+        "recipeCategory": ["Dinner"],
+        "recipeCuisine": "American",
+        "recipeIngredient": [
+          "2 lb lean ground beef",
+          "1 onion, diced",
+          "1 bell pepper, diced",
+          "2 Tbsp gluten-free chili powder (mild)",
+          "2 tsp ground cumin",
+          "2 (15 oz) cans kidney beans, drained",
+          "1 (28 oz) can crushed tomatoes",
+          "1 cup gluten-free beef broth",
+          "Shredded cheddar and sour cream, for serving",
+          "Gluten-free corn tortilla chips, for serving"
+        ],
+        "recipeInstructions": [
+          {"@type": "HowToStep", "text": "Brown the beef with the onion and pepper; drain."},
+          {"@type": "HowToStep", "text": "Add the spices, beans, tomatoes, and broth. Simmer 20-25 minutes."},
+          {"@type": "HowToStep", "text": "Serve half with toppings; cool and refrigerate the rest for tomorrow."}
+        ]
+      }
+    },
+    {"date": "2026-12-30", "kind": "leftovers", "of_date": "2026-12-29"},
+    {
+      "date": "2026-12-31",
+      "kind": "existing",
+      "slug": "sheet-pan-sausage-and-potatoes",
+      "name": "Sheet Pan Sausage and Potatoes",
+      "tags": ["Quick"],
+      "recipeIngredient": [
+        "1 lb gluten-free smoked sausage, sliced",
+        "1.5 lb baby potatoes, halved",
+        "2 Tbsp olive oil"
+      ]
+    },
+    {"date": "2027-01-01", "kind": "skip", "note": "Eating out"},
+    {"date": "2027-01-02", "kind": "skip"},
+    {"date": "2027-01-03", "kind": "skip"}
+  ]
+}

@@ -1,0 +1,50 @@
+midnight-glass:
+  primary-color: '#5b9dff'
+  accent-color: '#ffb547'
+  primary-background-color: '#0a1224'
+  secondary-background-color: '#111c36'
+  primary-text-color: '#e8eeff'
+  secondary-text-color: '#93a4cc'
+  disabled-text-color: '#5a6a90'
+  divider-color: rgba(140, 170, 255, 0.12)
+  rgb-primary-color: 91, 157, 255
+  rgb-accent-color: 255, 181, 71
+  rgb-primary-text-color: 232, 238, 255
+  rgb-card-background-color: 20, 34, 66
+  lovelace-background: 'radial-gradient(1200px 600px at 10% -10%, #1d3a75 0%, transparent 60%), radial-gradient(900px 500px at 110% 20%, #142f5e 0%, transparent 55%), linear-gradient(170deg, #070d1c 0%, #0b1730 50%, #0e1e3f 100%) fixed'
+  card-background-color: rgba(22, 38, 74, 0.72)
+  ha-card-background: rgba(22, 38, 74, 0.62)
+  ha-card-border-radius: 24px
+  ha-card-border-color: rgba(140, 175, 255, 0.14)
+  ha-card-border-width: 1px
+  ha-card-box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.05)
+  ha-dialog-border-radius: 28px
+  mdc-theme-surface: '#13203f'
+  ha-dialog-surface-background: '#13203f'
+  app-header-background-color: '#0a1224'
+  app-header-text-color: '#e8eeff'
+  app-header-selection-bar-color: '#ffb547'
+  sidebar-background-color: '#08101f'
+  sidebar-text-color: '#b4c2e6'
+  sidebar-icon-color: '#7d8fbc'
+  sidebar-selected-icon-color: '#ffb547'
+  sidebar-selected-text-color: '#ffffff'
+  state-icon-color: '#7fa6f0'
+  state-light-active-color: '#ffb547'
+  state-switch-active-color: '#4fd1c5'
+  state-media_player-active-color: '#b388ff'
+  state-binary_sensor-active-color: '#ff7a6b'
+  state-alarm_control_panel-armed_home-color: '#4fd1c5'
+  state-alarm_control_panel-armed_away-color: '#5b9dff'
+  state-alarm_control_panel-disarmed-color: '#93a4cc'
+  switch-checked-color: '#ffb547'
+  switch-checked-button-color: '#ffb547'
+  switch-checked-track-color: '#ffb547'
+  input-fill-color: rgba(255, 255, 255, 0.05)
+  ha-view-sections-row-gap: 16px
+  ha-section-border-radius: 28px
+  mush-card-primary-font-weight: '600'
+  mush-chip-background: rgba(22, 38, 74, 0.75)
+  mush-chip-border-radius: 18px
+  mush-chip-height: 40px
+  mush-chip-spacing: 8px

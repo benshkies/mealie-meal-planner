@@ -1,0 +1,18 @@
+# A minimal Mealie, only if you don't already run one. Change BASE_URL and TZ.
+# This is a generic starting point: see https://docs.mealie.io for the full options.
+services:
+  mealie:
+    image: ghcr.io/mealie-recipes/mealie:latest
+    container_name: mealie
+    restart: unless-stopped
+    ports:
+      - "9925:9000"
+    volumes:
+      - mealie-data:/app/data/
+    environment:
+      ALLOW_SIGNUP: "false"
+      TZ: Etc/UTC
+      BASE_URL: http://mealie.example.lan:9925
+
+volumes:
+  mealie-data:

@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+config.json
+state.json
+library.json
+week-*.json
+meal-plan-dashboard-backup-*.json
+*.bak*
+__pycache__/

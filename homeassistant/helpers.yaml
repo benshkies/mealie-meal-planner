@@ -1,0 +1,48 @@
+input_button:
+  plan_meals:
+    name: Plan meals
+    icon: mdi:silverware-fork-knife
+input_text:
+  meal_plan_requests:
+    name: Meal plan requests
+    icon: mdi:note-edit
+    min: 0
+    max: 255
+    mode: text
+  meal_plan_decision:
+    name: Meal plan decision
+    icon: mdi:check-decagram
+    min: 0
+    max: 100
+    mode: text
+input_datetime:
+  meal_plan_start_date:
+    name: Meal plan start date
+    icon: mdi:calendar
+    has_date: true
+    has_time: false
+input_boolean:
+  meal_plan_shopping_list:
+    name: Meal plan shopping list
+    icon: mdi:cart
+  meal_plan_swap_1:
+    name: Meal plan swap 1
+    icon: mdi:swap-horizontal
+  meal_plan_swap_2:
+    name: Meal plan swap 2
+    icon: mdi:swap-horizontal
+  meal_plan_swap_3:
+    name: Meal plan swap 3
+    icon: mdi:swap-horizontal
+  meal_plan_swap_4:
+    name: Meal plan swap 4
+    icon: mdi:swap-horizontal
+  meal_plan_swap_5:
+    name: Meal plan swap 5
+    icon: mdi:swap-horizontal
+  meal_plan_swap_6:
+    name: Meal plan swap 6
+    icon: mdi:swap-horizontal
+  meal_plan_swap_7:
+    name: Meal plan swap 7
+    icon: mdi:swap-horizontal
