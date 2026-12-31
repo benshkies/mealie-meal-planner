@@ -12,7 +12,7 @@ Steps 1–3 give you the Claude Code skill. Steps 4–7 add the Home Assistant b
 ## 2. Install the skill
 
 ```
-git clone <this repository> mealie-meal-planner
+git clone https://github.com/benshkies/mealie-meal-planner.git
 cd mealie-meal-planner
 mkdir -p ~/.claude/skills
 cp -r skill/weekly-meal-plan ~/.claude/skills/
